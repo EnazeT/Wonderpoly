@@ -1,0 +1,8 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Wonderpoly Uploader - login</title>
+<style>body{font-family:system-ui,sans-serif;background:#0d0b24;color:#e9e6ff;display:grid;place-items:center;height:100vh;margin:0}</style></head>
+<body><p id="m">Handing the TikTok login back to the uploader on your PC…</p>
+<script>
+// TikTok redirects here (https). The uploader script on the creator's own PC listens on localhost:8765 and swaps the code for a token.
+// Nothing is stored or sent anywhere else by this page.
+location.replace("http://localhost:8765/callback" + location.search);
+</script></body></html>
